@@ -15,6 +15,10 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PUBLIC_DIR = os.path.join(BASE_DIR, 'public')
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 
+# Garante que as pastas existam (necessário no Render)
+os.makedirs(PUBLIC_DIR, exist_ok=True)
+os.makedirs(DATA_DIR, exist_ok=True)
+
 
 # Configuração do logging
 logging.basicConfig(level=logging.INFO)
